@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-29",
+  "changes": [
+    {
+      "id": "cert-istqb",
+      "name": "ISTQB（News）",
+      "url": "https://istqb.org/category/news/",
+      "category": "certification",
+      "type": "html",
+      "diff_text": "+Search\n-The technical storage or access is required to create user profiles to send \n+The technical storage or access is required to create user profiles t"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-November 28, 2026\n+November 29, 2026"
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": []
+}
