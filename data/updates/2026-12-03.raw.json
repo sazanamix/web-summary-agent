@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-03",
+  "changes": [
+    {
+      "id": "company-veriserve",
+      "name": "ベリサーブ（プレスリリース）",
+      "url": "https://www.veriserve.co.jp/news/press/",
+      "category": "company",
+      "type": "html",
+      "diff_text": "+2026.12.02\n+サービス\n+プレス\n+人材不足時代、AIで高度化するロボットの社会実装を「品質」で支援「ロボット向け品質向上ソリューション」を提供開始\n-ソフトウェア検証のベリサーブ独自の生成系AIを用いた社内Chatツールの活用で業務支援と高度なサービスの開発・提供を推進～保有する5万レコード超のテスト観点を生成系AIに活用したサービス開発を目指す～\n-2023.06.20\n-プレス\n-企業活動\n-ソフトウェア検証のベリサーブ、より高度な品質保証技術開発に向け 研究開発\n+ソフトウェア検証のベリサーブ独自の生成系AIを用いた社内Chatツールの活用で業務支援と高度なサービスの開発・提供を推進～保有する5万レコード超のテスト観点を生"
+    },
+    {
+      "id": "company-sqip",
+      "name": "日科技連 SQiP（ソフトウェア品質委員会）",
+      "url": "https://www.juse.or.jp/sqip/",
+      "category": "company",
+      "type": "html",
+      "diff_text": "-2026.10.29\n-【重要なお知らせ】\n-当方から配信しているメール配信サービスについて"
+    },
+    {
+      "id": "tool-playwright",
+      "name": "Playwright（リリースノート／Atom）",
+      "url": "https://github.com/microsoft/playwright/releases.atom",
+      "category": "tool",
+      "type": "rss",
+      "diff_text": "- v1.65.2\n  https://github.com/microsoft/playwright/releases/tag/v1.65.2\n  <h3>Bug Fixes</h3>\n<ul>\n<li><a class=\"issue-link js-issue-link\" href=\"https://github.com/microsoft/playwright/pull/44468\">#44468</a> chore(deps): bump dependencies with advisories</li>\n</ul>"
+    },
+    {
+      "id": "tool-postman",
+      "name": "Postman（ブログ）",
+      "url": "https://blog.postman.com/",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-Postman adds site-wide licensing, Private Cloud, and an air-gapped client\n-Abhinav Asthana\n-Learn how Postman’s new site-wide licensing, Private Cloud, and air-gapped client help enterprises control deployment and secure API access for agents.\n+A Developer’s Guide to Building and Testing AI Agents with Astropods and the Postman Plugin\n+Pooja Mistry\n+Build AI agents on Astropods and test them with the Postman plugin — evals for deterministic checks, Postman Collections for the non-deterministic API calls.\n+Boxing in the LLM: REST Assured to Postman with Claude Code\n+Zain Jandali\n+Migrate REST Assured tests to Postman with Claude Code and the Postman plugin. A for loop runs boxed-in workers, and the Postman CLI checks the output.\n+Read more →\n+GitHub and CI/CD Security at Postman\n+Anish Sujanani\n+See how Postman built a CI/CD security visibility and remediation system across 23 GitHub orgs and 6000+ repos, raising 3000+ PRs. Read the breakdown.\n+Read more →\n-Your coding agent leaked the key. It was only following orders.\n-Aanchal Mishra\n-We’ve all done it. Your coding agent asks, for the fourteenth time today, whether it can run a command you’ve already approved…\n-Read more →\n-Give developers and agents API access with Postman Passport\n-Harsh Vardhan\n-Learn how Postman Passport gives developers and agents scoped API access with secret references, so nobody has to share the underlying API key.\n-Read more →"
+    },
+    {
+      "id": "tool-magicpod",
+      "name": "MagicPod（お知らせ）",
+      "url": "https://magicpod.com/news/",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "+2026.12.02\n+Wed\n+お知らせ\n+年末年始休業期間のお知らせ\n+誠に勝手ながら、弊社では下記の日程を年末年始休業日とさせていただきます。 年末年始休業日：2026年12月26日(土) - 2027年1月3日(日) ・休業期間中もMagicPodは通常通りご利用いただけます。 ・休業中のサポート依頼・お問い合わせにつきましては、1月4日(月)以降に対応させていただきます。\n-2026.08.10\n-Mon\n-お知らせ\n-「未来をつくるテクノロジー展 日経クロステックNEXT 東京 2026」にスポンサーとして参加します\n-MagicPodは、「未来をつくるテクノロジー展 日経クロステックNEXT 東京 2026」にスポンサーとして参加いたします。 「未来をつくるテクノロジー展」について 【概要】「未来をつくるテクノロジー展」は大きく5種類の専門展から成り立ちます。専門展のテーマは「AI」「DX」「情報セキュリティー」「製造」「建設」です。いずれも「未来をつく..."
+    },
+    {
+      "id": "tool-cypress",
+      "name": "Cypress（リリースノート／Atom）",
+      "url": "https://github.com/cypress-io/cypress/releases.atom",
+      "category": "tool",
+      "type": "rss",
+      "diff_text": "- v16.5.0\n  https://github.com/cypress-io/cypress/releases/tag/v16.5.0\n  <p>Changelog: <a href=\"https://docs.cypress.io/app/references/changelog#16-5-0\" rel=\"nofollow\">https://docs.cypress.io/app/references/changelog#16-5-0</a></p>\n\n- chore: release @cypress/webpack-dev-server-v6.2.2\n  https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.2.2\n  <p>[skip ci]</p>"
+    },
+    {
+      "id": "tool-vibium",
+      "name": "Vibium（リリースノート／Atom）",
+      "url": "https://github.com/VibiumDev/vibium/releases.atom",
+      "category": "tool",
+      "type": "rss",
+      "diff_text": "- nightly-2026.12.1-dev.20261201205749-ea772c7\n  https://github.com/VibiumDev/vibium/releases/tag/nightly-2026.12.1-dev.20261201205749-ea772c7\n  <p>Automated, unsupported nightly build from main.</p>"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 1, 2026\n+December 2, 2026"
+    },
+    {
+      "id": "ai-openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "+Bringing dots to more people in ChatGPT\n+Product\n+Dec 2, 2026\n+OpenAI and AWS expand partnership at re:Invent\n+Company\n+Dec 1, 2026\n-The Silent Consensus\n-Intelligence Age\n-Nov 18, 2026\n-Research acceleration: The jagged frontier\n-Research\n-Nov 18, 2026"
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": []
+}
