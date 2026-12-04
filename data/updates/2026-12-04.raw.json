@@ -2,20 +2,12 @@
   "date": "2026-12-04",
   "changes": [
     {
-      "id": "cert-jstqb",
-      "name": "JSTQB（お知らせ）",
-      "url": "https://www.jstqb.jp/news",
-      "category": "certification",
+      "id": "company-veriserve",
+      "name": "ベリサーブ（プレスリリース）",
+      "url": "https://www.veriserve.co.jp/news/press/",
+      "category": "company",
       "type": "html",
-      "diff_text": "-NEW"
-    },
-    {
-      "id": "cert-istqb",
-      "name": "ISTQB（News）",
-      "url": "https://istqb.org/category/news/",
-      "category": "certification",
-      "type": "html",
-      "diff_text": "+Brussels, November 27th, 2026. At the recent ISTQB® General Assembly in Lisbon, Portugal, elections were held for the Vice-Chair positions for some of its working groups. The results have now been officially approved. Congratulations to all who were elected and thank you to those who stepped forward with their nominations! Working Groups (WGs) play a…\n+Continue reading\n+→\n-Continue reading\n-→\n-The International Software Testing Qualifications Board (ISTQB®) is proud to announce that Erik van Veenendaal has been awarded the prestigious title of ISTQB® Fellow during the ISTQB® General Assembly held in Copenhagen. The ISTQB® Fellow Program recognizes individuals who have made an outstanding contribution to the organization and to the advancement of software testing worldwide….\n-The technical storage or access is required to create user profiles t\n+The technical storage or access is required to create user profiles to send advertising, or to track th"
+      "diff_text": "+2026.12.04\n+サービス\n+プレス\n+AI駆動開発の品質ノウハウを生かし「QCD」改善支援へ「AIDDカイゼンソリューション」提供開始\n-ソフトウェア検証のベリサーブ独自の生成系AIを用いた社内Chatツールの活用で業務支援と高度なサービスの開発・提供を推進～保有する5万レコード超のテスト観点を生\n+ソフトウェア検証のベリ"
     },
     {
       "id": "tool-autify",
@@ -23,23 +15,7 @@
       "url": "https://help.autify.com/docs/ja/release-notes",
       "category": "tool",
       "type": "html",
-      "diff_text": "+2026 | NoCode Web | Autify\n+For the complete documentation index, see\n+llms.txt\n+. Markdown versions of documentation pages are available by appending\n+.md\n+to page URLs.\n+コンテンツへスキップ\n+GitBook Assistant\n+GitBookアシスタント\n+GitBook Assistant\n+ドキュメントについてお手伝いします。\n+このページは何について説明していますか？\n+次に何を読むべきですか？\n+例を教えてもらえますか？\n+⌘\n+Ctrl\n+i\n+AI\n+あなたのコンテキストに基づいて\n+送信\n+Autify\n+日本語\n+はじめに\n+Autify University\n+Autify University\n+基礎編\n+応用編\n+各種連携\n+通知\n+動画\n+Autify JavaScriptスニペット\n+Autify JavaScriptスニペット\n+トラブルシューティング\n+シナリオレコーディング\n+テスト実行\n+よくあるエラー\n+アカウント\n+Tips\n+FAQ\n+シナリオ作成\n+テスト実行\n+テスト結果\n+Autify Connect\n+設定\n+契約\n+その他\n+Tips\n+「シナリオ」が見つけづらいです。シナリオ名をつけるコツはありますか？\n+メールテスト\n+JSステップ\n+セレクトボックス\n-Documentation Index\n-Fetch the complete documentation index at:\n-https://help.autify.com/llms.txt\n-Use this file to discover all available pages before exploring further.\n-検索\n-CTRL+K\n-Press CTRL+K to open search\n-協力を受けています\n-リリースノート"
-    },
-    {
-      "id": "tool-postman",
-      "name": "Postman（ブログ）",
-      "url": "https://blog.postman.com/",
-      "category": "tool",
-      "type": "html",
-      "diff_text": "+Agents, Skills, Tools, and Plugins\n+Pooja Mistry\n+Learn how AI agents use skills, tools, and plugins, and how the Postman plugin and Astropods help you build, test, and deploy agents in production.\n+Read more →\n-Agentic SDLC Part 1: Design with the Context Graph\n-Talia Kohan\n-Use the Postman Context Graph to design an API feature before Claude writes code. Watch the design phase of the agentic SDLC, then try it.\n-Read more →"
-    },
-    {
-      "id": "tool-cypress",
-      "name": "Cypress（リリースノート／Atom）",
-      "url": "https://github.com/cypress-io/cypress/releases.atom",
-      "category": "tool",
-      "type": "rss",
-      "diff_text": "- chore: release @cypress/webpack-dev-server-v6.2.3\n  https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.2.3\n  <p>[skip ci]</p>"
+      "diff_text": "-3 日前\n+4 日前"
     },
     {
       "id": "ai-anthropic",
@@ -47,15 +23,7 @@
       "url": "https://www.anthropic.com/news",
       "category": "ai",
       "type": "html",
-      "diff_text": "-December 2, 2026\n+December 3, 2026\n-286\n+287\n+Joint statement on transition to post-quantum cryptography\n+Security\n+Dec 2, 2026\n+Dec 2, 2026\n+Security\n+Joint statement on transition to post-quantum cryptography\n-We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\n-Anthropic files S-1 with the SEC for proposed initial public offering\n-Today, Anthropic, \n+We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% di"
-    },
-    {
-      "id": "ai-openai",
-      "name": "OpenAI News",
-      "url": "https://openai.com/news/",
-      "category": "ai",
-      "type": "html",
-      "diff_text": "+How we measure alignment\n+Safety and Alignment\n+Dec 3, 2026\n+The demand for frontier intelligence\n+Research\n+Dec 2, 2026\n+OpenAI and Salesforce expand their partnership\n+Company\n+Dec 2, 2026\n+Joint statement on transition to post-quantum cryptography\n+Security\n+Dec 2, 2026\n-OpenAI and Cisco introduce Shirudo\n-Security\n-Nov 23, 2026\n-Perplexity and Intelligence\n-Research\n-Nov 22, 2026\n-MedChemBench: Benchmarking AI for medicinal chemistry\n-Research\n-Nov 20, 2026\n-How OpenAI’s Performance Factory keeps ChatGPT fast\n-Engineering\n-Nov 19, 2026"
+      "diff_text": "-December 3, 2026\n+December 4, 2026"
     }
   ],
   "errors": [
