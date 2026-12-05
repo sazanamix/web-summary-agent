@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-05",
+  "changes": [
+    {
+      "id": "tool-postman",
+      "name": "Postman（ブログ）",
+      "url": "https://blog.postman.com/",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "+What’s new in Postman: MCP Events and CLI testing\n+Quinton Wall\n+Postman now supports MCP Events, MCP testing in the Postman CLI, and non-DCR OAuth in Fabric. See what shipped and try the commands.\n+Read more →\n-Shubham Ranjan\n+Tanaya Jha\n-Agentic SDLC Part 2: Develop Against the Design Package\n-Talia Kohan\n-Build an API feature with Claude against simulated dependencies and a reviewed design package. See the develop phase of the agentic SDLC in action.\n-Read more →",
+      "summary": "Postmanの最新アップデートとして、「MCP Events」のサポートやPostman CLIでのMCPテスト機能が追加されました。あわせて、Fabricにおける非DCR OAuthのサポートも導入されています。開発者は新機能を活用し、CLI経由でのテストなどを試すことができます。"
+    },
+    {
+      "id": "tool-cypress",
+      "name": "Cypress（リリースノート／Atom）",
+      "url": "https://github.com/cypress-io/cypress/releases.atom",
+      "category": "tool",
+      "type": "rss",
+      "diff_text": "- chore: release @cypress/webpack-dev-server-v6.2.4\n  https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.2.4\n  <p>[skip ci]</p>",
+      "summary": "CypressのWebpack連携パッケージである「@cypress/webpack-dev-server-v6.2.4」に関するリリースコミットが確認されました。主に内部的なメンテナンスを目的とした更新となっています。"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 4, 2026\n+December 5, 2026",
+      "summary": "サイト上で日付表記の軽微な更新が検出されました。新着記事の公開や機能発表などの実質的なコンテンツ変更は確認されていません。"
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": [],
+  "new_candidates": [],
+  "summary_source": "gemini"
+}
