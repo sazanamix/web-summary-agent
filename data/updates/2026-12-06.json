@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-06",
+  "changes": [
+    {
+      "id": "tool-autify",
+      "name": "Autify（リリースノート）",
+      "url": "https://help.autify.com/docs/ja/release-notes",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-4 日前\n+5 日前",
+      "summary": "表示日付の更新のみが検出されており、新機能の追加や不具合修正といった実質的なリリース内容の変更はありません。"
+    },
+    {
+      "id": "tool-cypress",
+      "name": "Cypress（リリースノート／Atom）",
+      "url": "https://github.com/cypress-io/cypress/releases.atom",
+      "category": "tool",
+      "type": "rss",
+      "diff_text": "- chore: release @cypress/webpack-dev-server-v6.2.5\n  https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.2.5\n  <p>[skip ci]</p>",
+      "summary": "CypressのWebpack開発サーバー向けパッケージ「@cypress/webpack-dev-server」のバージョン6.2.5がリリースされました。主にメンテナンスを目的とした更新となっています。"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 5, 2026\n+December 6, 2026\n-287\n+288\n+Joint statement from Anthropic and OpenAI on recent advances in cryptography\n+We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\n+Announcements\n+Dec 5, 2026\n+Dec 5, 2026\n+Announcements\n+Joint statement from Anthropic and OpenAI on recent advances in cryptography\n+We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\n-We’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\n-Expanding our partnership with GSA to bring Claude to all levels of government\n-We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\n-Partnerships\n-Oct 27, 2026\n-Oct 27, 2026\n-Partnerships\n-Expanding our partnership with GSA to bring Claude to all levels of government\n-We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% di\n+We’re highlighting",
+      "summary": "AnthropicはOpenAIと共同で、暗号技術の進展に関する共同声明を発表しました。未公開モデルのテスト中に研究者が発見した脆弱性に言及し、ポスト量子暗号規格への迅速な移行を支持しています。"
+    },
+    {
+      "id": "ai-openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "+Joint statement from OpenAI and Anthropic on recent advances in cryptography\n+Security\n+Dec 5, 2026\n-Searching for distant planets with Astra\n-Science\n-Nov 24, 2026",
+      "summary": "OpenAIはAnthropicと共同で、暗号技術の最新動向に関するセキュリティ声明を公開しました。次世代の暗号標準やセキュリティ対策の推進に向けた両社の見解が示されています。"
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": [],
+  "new_candidates": [],
+  "summary_source": "gemini"
+}
