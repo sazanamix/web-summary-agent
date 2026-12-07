@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-07",
+  "changes": [
+    {
+      "id": "company-valtes-hd",
+      "name": "バルテス・ホールディングス（お知らせ）",
+      "url": "https://www.valtes-hd.co.jp/news/press/",
+      "category": "company",
+      "type": "html",
+      "diff_text": "+2026年12月07日\n+プレスリリース\n+グループ会社情報\n+タビュラ、全国3,200校以上で導入されるコードタクトの授業支援クラウド「スクールタクト」のUI/UX改善事例を公開～学校現場の利用環境を踏まえた体験設計から、企業ブランディングまで継続的に支援～\n-テスト自動化の基本から高度なテクニックまで幅広くカバーする一冊 『プロが分かりやすく解説　テスト自動化「基本のキ」』を出版\n-2025年03月21日\n-お知らせ\n-プレスリリース\n-女性活躍推進企業として「えるぼし認定」で最高位となる3つ星を取得\n-2025年03月12日\n-プレスリリース\n-グループ会社情報\n-ソフトウェアのテスト・品質向上のバルテス、「ウェ\n+テスト自動化の基本から高度なテクニックまで幅広くカバーする一冊 『プロが分かりやすく解説　",
+      "summary": "+2026年12月07日 +プレスリリース +グループ会社情報 +タビュラ、全国3,200校以上で導入されるコードタクトの授業支援クラウド「スクールタクト」のUI/UX改善事例を公開～学校現場の利用環境を踏まえた体験設計から、企業ブランディングまで継続的に支援～ -テスト自動化の基本から高度なテクニックまで幅広くカバーする一冊 『プロが分かりやすく解説　テスト自動化「基本のキ」』を出版 -2025…\n(要約なし: API応答の解析に失敗)"
+    },
+    {
+      "id": "tool-autify",
+      "name": "Autify（リリースノート）",
+      "url": "https://help.autify.com/docs/ja/release-notes",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-5 日前\n+6 日前",
+      "summary": "-5 日前 +6 日前\n(要約なし: API応答の解析に失敗)"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 6, 2026\n+December 7, 2026\n-Investing in the public benefit\n-We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\n-Anthropic files S-1 with the SEC for proposed initial public offering\n-Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\n-Early progress on accelerating drug development with Claude\n-We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.\n+Measuring model capabilities for pacing the frontier\n+Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.\n+Joint statement from Anthropic and OpenAI on recent advances in cryptography\n+We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\n+Early progress on accelerating drug development with Claude\n+We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.\n-AI for Science expands to foundations and research institutions\n-We’re highlighting\n+AI for Science expands",
+      "summary": "-December 6, 2026 +December 7, 2026 -Investing in the public benefit -We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increase…\n(要約なし: API応答の解析に失敗)"
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": [],
+  "new_candidates": [],
+  "summary_source": "gemini_failed: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+}
