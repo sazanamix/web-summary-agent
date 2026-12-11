@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-11",
+  "changes": [
+    {
+      "id": "tool-selenium",
+      "name": "Selenium（リリースノート／Atom）",
+      "url": "https://github.com/SeleniumHQ/selenium/releases.atom",
+      "category": "tool",
+      "type": "rss",
+      "diff_text": "- Selenium 4.55.0\n  https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.55.0\n  <h2>Detailed Changelogs by Component</h2>\n<p><a href=\"https://camo.githubusercontent.com/808047dc75932b96d401a7838642c07e8d27dbeb8b24f7b91bbbf8aa0ab0ba91/68747470733a2f2f7777772e73656c656e69756d2e6465762f696d616765732f70726f6772616d6d696e672f6a6176612e737667\" rel=\"noopener noreferrer nofollow\" targe"
+    },
+    {
+      "id": "tool-playwright",
+      "name": "Playwright（リリースノート／Atom）",
+      "url": "https://github.com/microsoft/playwright/releases.atom",
+      "category": "tool",
+      "type": "rss",
+      "diff_text": "- v1.66.0\n  https://github.com/microsoft/playwright/releases/tag/v1.66.0\n  <h2>🔁 More control over retries</h2>\n<p><a href=\"https://playwright.dev/docs/api/class-testconfig#test-config-retries\" rel=\"nofollow\">testConfig.retries</a>, <a href=\"https://playwright.dev/docs/api/class-testproject#test-project-retries\" rel=\"nofollow\">testProject.retries</a> and the <code>retries<"
+    },
+    {
+      "id": "tool-autify",
+      "name": "Autify（リリースノート）",
+      "url": "https://help.autify.com/docs/ja/release-notes",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-9 日前\n+11 日前"
+    },
+    {
+      "id": "tool-postman",
+      "name": "Postman（ブログ）",
+      "url": "https://blog.postman.com/",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "+Let an agent change your API, and know when to stop\n+Anthony Viard\n+Run Claude Code auto-fix with the gate-loop skill on an API quality gate: a compatible fix in two rounds, and an agent that knows when to stop.\n+Read more →\n-GitHub and CI/CD Security at Postman\n-Anish Sujanani\n-See how Postman built a CI/CD security visibility and remediation system across 23 GitHub orgs and 6000+ repos, raising 3000+ PRs. Read the breakdown.\n-Read more →"
+    },
+    {
+      "id": "tool-vibium",
+      "name": "Vibium（リリースノート／Atom）",
+      "url": "https://github.com/VibiumDev/vibium/releases.atom",
+      "category": "tool",
+      "type": "rss",
+      "diff_text": "- nightly-2026.12.10-dev.20261210013308-8a960fc\n  https://github.com/VibiumDev/vibium/releases/tag/nightly-2026.12.10-dev.20261210013308-8a960fc\n  <p>Automated, unsupported nightly build from main.</p>"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 10, 2026\n+December 11, 2026\n-288\n+289\n+Updating the alignment and AI R&D risk assessments from our August Risk Report\n+We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\n+Announcements\n+Dec 10, 2026\n+Dec 10, 2026\n+Announcements\n+Updating the alignment and AI R&D risk assessments from our August Risk Report\n+We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\n-Announcements\n-Introducing Claude Fable 5.2 and Claude Mythos 5.2\n-Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\n-AI for Science expands to foundations and research institutions\n-We’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\n-Announcements\n-Oct 28, 2026\n-Oct 28, 2026\n-Announcements\n-AI for Science expand\n+Announceme"
+    },
+    {
+      "id": "ai-openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "+Reconstructing molecular structures with AI\n+Research\n+Dec 10, 2026\n-OpenAI and Salesforce expand their partnership\n-Company\n-Dec 2, 2026"
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": []
+}
