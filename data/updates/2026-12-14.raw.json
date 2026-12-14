@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "changes": [
+    {
+      "id": "company-valtes-hd",
+      "name": "バルテス・ホールディングス（お知らせ）",
+      "url": "https://www.valtes-hd.co.jp/news/press/",
+      "category": "company",
+      "type": "html",
+      "diff_text": "+2026年12月14日\n+プレスリリース\n+グループ会社情報\n+バルテス、「JSTQB® Advanced Level テストアナリスト（ALTA）」の新シラバスに対応したeラーニング講座をリニューアル～講座内容を拡充、図表によ\n-初心者からプロまで使えるエンジニア必携の決定版『ソフトウェアテストの教科書』が好評につき第8版に増刷決定！\n-2025年04月24日\n-お知らせ\n-プレスリリース\n-テスト自動化の基本から高度なテクニックまで幅広くカバーする一冊 『プロが分かりやすく解説　\n+初心者からプロまで使える"
+    },
+    {
+      "id": "company-ptw",
+      "name": "ポールトゥウィン（お知らせ）",
+      "url": "https://www.ptw.inc/news/",
+      "category": "company",
+      "type": "html",
+      "diff_text": "+2026.12.14\n+NEWS\n+【登壇レポート】AI駆動開発で品質保証はどう変わるか ― CTO後藤がJSTQBカンファレンス 2026 Autumnのパネルディスカッションに登壇\n+【登壇レポート】AI駆動開発で品質保証はどう変わるか ― CTO後藤がJSTQBカンファレンス 2026 Autumnのパネルディ...\n-2026.02.26\n-NEWS\n-【記事・動画：Knowledge Hub by PTW】「品質改善プロジェクトvol.3 ｜“標準化の落とし穴”を超える、現場に根づく品質定着アプローチ」公開\n-【記事・動画：Knowledge Hub by PTW】「品質改善プロジェクトvol.3 ｜“標準化の落とし穴”を超える、現場に"
+    },
+    {
+      "id": "tool-autify",
+      "name": "Autify（リリースノート）",
+      "url": "https://help.autify.com/docs/ja/release-notes",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-12 日前\n+14 日前"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 13, 2026\n+December 14, 2026"
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": []
+}
