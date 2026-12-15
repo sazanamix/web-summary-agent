@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-16",
+  "changes": [
+    {
+      "id": "company-valtes-hd",
+      "name": "バルテス・ホールディングス（お知らせ）",
+      "url": "https://www.valtes-hd.co.jp/news/press/",
+      "category": "company",
+      "type": "html",
+      "diff_text": "+2026年12月15日\n+プレスリリース\n+グループ会社情報\n+バルテス、消費税率引下げに伴うシステム改修を支援する「税率改正検証サービス」を提供開始～過去の税率改正時のシステム障害の分析結果を踏まえ、改修前に確認すべき10項目のチェックリストも公開～\n-グループ会社情報\n-バルテス株式会社、新社長就任のお知らせ\n-2025年05月07日\n-お知らせ\n-プレスリリース\n-日本サイバーセキュリティファンド1号投資事業有限責任組合への参画のお知らせ\n-2025年04月24日\n-お知らせ\n-プレスリリース\n-初心者からプロまで使える\n+グループ会",
+      "summary": "+2026年12月15日 +プレスリリース +グループ会社情報 +バルテス、消費税率引下げに伴うシステム改修を支援する「税率改正検証サービス」を提供開始～過去の税率改正時のシステム障害の分析結果を踏まえ、改修前に確認すべき10項目のチェックリストも公開～ -グループ会社情報 -バルテス株式会社、新社長就任のお知らせ -2025年05月07日 -お知らせ -プレスリリース -日本サイバーセキュリティ…\n(要約なし: API応答の解析に失敗)"
+    },
+    {
+      "id": "company-ptw",
+      "name": "ポールトゥウィン（お知らせ）",
+      "url": "https://www.ptw.inc/news/",
+      "category": "company",
+      "type": "html",
+      "diff_text": "+2026.12.15\n+NEWS\n+ポールトゥウィンの社内報「Jump!!!」が「社内報アワード2026」でブロンズ賞を受賞\n+ポールトゥウィンの社内報「Jump!!!」が「社内報アワード2026」でブロンズ賞を受賞\n-【記事・動画：Knowledge Hub by PTW】「なぜ品質課題は繰り返されるのか。改善策を浸透させるQAプロ集団「Q-Force」の実践知」公開\n-【記事・動画：Knowledge Hub by PTW】「なぜ品質課題は繰り返されるのか。改善策を浸透させるQAプロ集団「Q-Fo...\n+【記事・動画：Knowledge Hub by PTW】「なぜ品質課題は繰り返さ",
+      "summary": "+2026.12.15 +NEWS +ポールトゥウィンの社内報「Jump!!!」が「社内報アワード2026」でブロンズ賞を受賞 +ポールトゥウィンの社内報「Jump!!!」が「社内報アワード2026」でブロンズ賞を受賞 -【記事・動画：Knowledge Hub by PTW】「なぜ品質課題は繰り返されるのか。改善策を浸透させるQAプロ集団「Q-Force」の実践知」公開 -【記事・動画：Know…\n(要約なし: API応答の解析に失敗)"
+    },
+    {
+      "id": "cert-istqb",
+      "name": "ISTQB（News）",
+      "url": "https://istqb.org/category/news/",
+      "category": "certification",
+      "type": "html",
+      "diff_text": "-ISTQB® (International Software Testing Qualifications Board) has announced the retirement of three certifications, effective 1 January 2027, as part of its ongoing commitment to maintaining a relevant, focused, and sustainable certification portfolio. The certifications being retired are: Supporting a Focused and Relevant Certification Portfolio ISTQB® regularly evaluates its certification portfolio to ensure that it continues…\n+ISTQB® (International Software Testing Qualifications Board) has announced the retirement of three certifications, effective 1 January 2027, as part of its ongoing commitment to maintaining a relevant, focused, and sustainable certification portfolio. The certifications being retired are: ISTQB® Certified Tester Model-Based Tester (CT-MBT) ISTQB® Certified Tester Gambling Industry Tester (CT-GT) ISTQB® Certified Tester Agile Test…\n-The technical storage or access is required to create user profiles to send advertising, or to track th\n+The technical storage or access is required to create user profiles to send advertising, or to track",
+      "summary": "-ISTQB® (International Software Testing Qualifications Board) has announced the retirement of three certifications, effective 1 January 2027, as part of its ongoing commitment to maintaining a relevan…\n(要約なし: API応答の解析に失敗)"
+    },
+    {
+      "id": "tool-autify",
+      "name": "Autify（リリースノート）",
+      "url": "https://help.autify.com/docs/ja/release-notes",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-14 日前\n+15 日前",
+      "summary": "-14 日前 +15 日前\n(要約なし: API応答の解析に失敗)"
+    },
+    {
+      "id": "tool-postman",
+      "name": "Postman（ブログ）",
+      "url": "https://blog.postman.com/",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-A Developer’s Guide to Building and Testing AI Agents with Astropods and the Postman Plugin\n-Pooja Mistry\n-Build AI agents on Astropods and test them with the Postman plugin — evals for deterministic checks, Postman Collections for the non-deterministic API calls.\n+WAG with Passport: Giving AI Agents Scoped API Access\n+Arpit Kumar\n+Learn how Workload Authorization Grant (WAG) gives AI agents their own identity, and how Passport turns it into scoped, safe access to any API.\n+Cross-Service Context for Your Agent: Webinar on Dec 15\n+Talia Kohan\n+Join our free Dec 15 webinar on the Postman Context Graph and find who depends on your API before you change it. Register on Luma or LinkedIn.\n+Read more →\n-Agents, Skills, Tools, and Plugins\n-Pooja Mistry\n-Learn how AI agents use skills, tools, and plugins, and how the Postman plugin and Astropods help you build, test, and deploy agents in production.\n-Read more →",
+      "summary": "-A Developer’s Guide to Building and Testing AI Agents with Astropods and the Postman Plugin -Pooja Mistry -Build AI agents on Astropods and test them with the Postman plugin — evals for deterministic…\n(要約なし: API応答の解析に失敗)"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 14, 2026\n+December 15, 2026",
+      "summary": "-December 14, 2026 +December 15, 2026\n(要約なし: API応答の解析に失敗)"
+    },
+    {
+      "id": "ai-openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "+AI use is accelerating. So is the gap between companies.\n+Company\n+Dec 15, 2026\n+Meet Skydive\n+Product\n+Dec 14, 2026\n+Preserving human understanding in the age of superintelligence\n+Company\n+Dec 14, 2026\n+Is insurance the answer?\n+Intelligence Age\n+Dec 14, 2026\n-How much water and electricity does AI use?\n-Global Affairs\n-Dec 9, 2026\n-Scaling a coordinated response to critical vulnerabilities\n-Security\n-Dec 8, 2026\n-Millennium expands access to OpenAI models and expertise\n-Company\n-Dec 8, 2026\n-Joint statement from OpenAI and Anthropic on recent advances in cryptography\n-Security\n-Dec 5, 2026",
+      "summary": "+AI use is accelerating. So is the gap between companies. +Company +Dec 15, 2026 +Meet Skydive +Product +Dec 14, 2026 +Preserving human understanding in the age of superintelligence +Company +Dec 14, …\n(要約なし: API応答の解析に失敗)"
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": [],
+  "new_candidates": [
+    {
+      "hub_id": "hub-awesome-testing",
+      "hub_name": "awesome-testing (GitHub)",
+      "hub_url": "https://github.com/TheJambo/awesome-testing",
+      "category": "tool",
+      "candidates": [
+        {
+          "text": "Agnost AI",
+          "url": "https://agnost.ai/"
+        }
+      ]
+    }
+  ],
+  "summary_source": "gemini_failed: 503 Service Unavailable: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+}
