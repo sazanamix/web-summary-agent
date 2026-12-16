@@ -1,19 +1,6 @@
 {
   "date": "2026-12-16",
-  "new_candidates": [
-    {
-      "hub_id": "hub-awesome-testing",
-      "hub_name": "awesome-testing (GitHub)",
-      "hub_url": "https://github.com/TheJambo/awesome-testing",
-      "category": "tool",
-      "candidates": [
-        {
-          "text": "Agnost AI",
-          "url": "https://agnost.ai/"
-        }
-      ]
-    }
-  ],
+  "new_candidates": [],
   "errors": [],
-  "checked_at": "2026-12-15T15:58:21.711047+00:00"
+  "checked_at": "2026-12-16T09:44:56.662984+00:00"
 }
