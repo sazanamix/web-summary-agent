@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-17",
+  "changes": [
+    {
+      "id": "tool-postman",
+      "name": "Postman（ブログ）",
+      "url": "https://blog.postman.com/",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "+Test your MCP server’s skills with the Postman CLI\n+Anthony Viard\n+Use postman mcp skills in the Postman CLI to check that the skills your MCP server publishes match their manifest, locally and in CI.\n+Read more →\n-Fix failing API contract tests in CI with Claude Code\n-Anthony Viard\n-Run a Postman Collection in CI and let Claude Code auto-fix repair failures on the PR. See three real runs and the guardrails to put in place.\n-Read more →",
+      "summary": "+Test your MCP server’s skills with the Postman CLI +Anthony Viard +Use postman mcp skills in the Postman CLI to check that the skills your MCP server publishes match their manifest, locally and in CI…\n(要約なし: API応答の解析に失敗)"
+    },
+    {
+      "id": "tool-magicpod",
+      "name": "MagicPod（お知らせ）",
+      "url": "https://magicpod.com/news/",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "+2026.12.17\n+Thu\n+お知らせ\n+「AI駆動開発サミット 2027」にスポンサーとして参加します\n+MagicPodは、「AI駆動開発サミット 2027」にスポンサーとして参加いたします。 「AI駆動開発サミット 2027」について 【概要】生成AIの登場と進化により、いま私たちはソフトウェア開発の歴史における最大の転換点に立っています。「AIをツールとして使う」フェーズは終わり、「AIがソフトウェア開発を行う主体としての開発プロセスを再構築...\n+2026.12.17\n+Thu\n+お知らせ\n+「PHPカンファレンス関西 2026」にブロンズスポンサーとして参加します\n+MagicPodは、「PHPカンファレンス関西 2026」にブロンズスポンサーとして参加いたします。 「PHPカンファレンス関西 2026」について 【概要】PHPカンファレンス関西は、関西のPHPerが集まり、技術や経験を共有する技術カンファレンスです。2024年の大阪、2025年の神戸に続き、2026年は京都で開催します。今年のテーマは「次は、ここから始ま...\n-2026.10.08\n-Thu\n-プレスリリース\n-AIエージェントがテストを代行する「AIテストセンター」と、自動化が困難なモバイルテストに対応した「実機テストセンター」を提供開始\n-AIテスト自動化プラットフォームを提供する株式会社MagicPod（東京都中央区、代表取締役：伊藤 望）は、2つの「テストセンター」サービスを新たに提供開始したことをお知らせします。 2つのテストセンターについて 1つ目は「MagicPod AIテストセンター」で、お客様が開発資料・ユーザーマニュアル・テスト仕様書などのドキュメントを提供する...\n-2026.09.24\n-Thu\n-メディア掲載\n-【メディア掲載】「Think IT」でエバンジェリスト伊藤の記事が掲載されました\n-2026年9月24日 の「Think IT」で、エバンジェリスト伊藤の記事が掲載されました。 「Think IT」は、“オープンソース技術の実践活用メディア” をスローガンに、インプレスグループが運営するエンジニアのための技術解説サイトで、開発の現場で役立つノウハウ記事を毎日公開。 2004年の開設当初からOSS（オープンソースソフトウェア）に着目、...",
+      "summary": "+2026.12.17 +Thu +お知らせ +「AI駆動開発サミット 2027」にスポンサーとして参加します +MagicPodは、「AI駆動開発サミット 2027」にスポンサーとして参加いたします。 「AI駆動開発サミット 2027」について 【概要】生成AIの登場と進化により、いま私たちはソフトウェア開発の歴史における最大の転換点に立っています。「AIをツールとして使う」フェーズは終わり、「…\n(要約なし: API応答の解析に失敗)"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 16, 2026\n+December 17, 2026\n+Updating the alignment and AI R&D risk assessments from our August Risk Report\n+We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\n-Early progress on accelerating drug development with Claude\n-We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.\n-291\n+292\n+Advancing the Model Hardware Standard with Arm\n+We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\n+Announcements\n+Dec 16, 2026\n+Dec 16, 2026\n+Announcements\n+Advancing the Model Hardware Standard with Arm\n+We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\n-Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\n-Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purcha\n+Anthropic announces closing of initial public offering, including",
+      "summary": "-December 16, 2026 +December 17, 2026 +Updating the alignment and AI R&D risk assessments from our August Risk Report +We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk…\n(要約なし: API応答の解析に失敗)"
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": [],
+  "new_candidates": [],
+  "summary_source": "gemini_failed: 503 Service Unavailable: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+}
