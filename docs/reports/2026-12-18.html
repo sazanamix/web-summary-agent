@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>更新レポート 2026-12-18</title>
+<style>
+:root { color-scheme: light dark; }
+body { font-family: -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic", sans-serif;
+       max-width: 900px; margin: 0 auto; padding: 24px 16px 80px; line-height: 1.7; }
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.2rem; margin-top: 2rem; }
+.site { border: 1px solid rgba(128,128,128,0.35); border-radius: 8px; padding: 14px 16px; margin: 12px 0; }
+.site h3 { margin: 0 0 6px; font-size: 1rem; }
+.badge { display: inline-block; font-size: 0.75rem; padding: 2px 8px; border-radius: 999px;
+         background: rgba(100,150,255,0.18); margin-left: 6px; }
+.diff { background: rgba(128,128,128,0.08); border-radius: 6px; padding: 8px 10px;
+        font-size: 0.85rem; white-space: pre-wrap; overflow-x: auto; margin-top: 8px; }
+.dates { list-style: none; padding: 0; }
+.dates li { margin: 6px 0; }
+.dates a { text-decoration: none; font-weight: 600; }
+.count { color: #888; font-size: 0.9rem; }
+.candidate { font-size: 0.9rem; margin: 4px 0; }
+footer { margin-top: 3rem; font-size: 0.8rem; color: #888; }
+a { color: #3b7dd8; }
+</style>
+</head>
+<body>
+<h1>更新レポート: 2026-12-18</h1>
+<p><a href="../index.html">◀ 一覧に戻る</a></p>
+<h2>ツール</h2>
+<div class="site"><h3><a href="https://github.com/microsoft/playwright/releases.atom" target="_blank" rel="noopener">Playwright（リリースノート／Atom）</a><span class="badge">ツール</span></h3><p>Playwrightのバージョン1.66.1がリリースされました。macOSのWebKit環境において、一部ロケールでnavigator.languageがAccept-Languageと一致しない不具合などのバグ修正が行われています。</p><details><summary>差分/新着の詳細</summary><div class="diff">- v1.66.1
+  https://github.com/microsoft/playwright/releases/tag/v1.66.1
+  &lt;h3&gt;Bug Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;issue-link js-issue-link&quot; href=&quot;https://github.com/microsoft/playwright/issues/44630&quot;&gt;#44630&lt;/a&gt; [Bug]: WebKit on macOS: navigator.language doesn&#x27;t match Accept-Language for some locales (ja-JP becomes ja)&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;issue-link js-issue-link&quot; href=&quot;https</div></details></div>
+<div class="site"><h3><a href="https://help.autify.com/docs/ja/release-notes" target="_blank" rel="noopener">Autify（リリースノート）</a><span class="badge">ツール</span></h3><p>サイト上の表示日付に関する軽微な更新のみが検出されました。機能追加や仕様変更などの重要なアップデート情報は含まれていません。</p><details><summary>差分/新着の詳細</summary><div class="diff">-16 日前
++17 日前</div></details></div>
+<div class="site"><h3><a href="https://blog.postman.com/" target="_blank" rel="noopener">Postman（ブログ）</a><span class="badge">ツール</span></h3><p>Postman CLIを活用したKubernetes Jobのデバッグに関する記事が公開されました。Pending状態が続いていたGPUジョブに対し、Claude CodeとPostmanプラグインを用いて原因を特定・修正しクラスタ上で検証した事例が紹介されています。</p><details><summary>差分/新着の詳細</summary><div class="diff">+Debugging a Kubernetes Job using the Postman CLI
++Talia Kohan
++A Kubernetes GPU job sat in Pending for 28 days. See how Claude Code and the Postman plugin found the cause, fixed it, and tested the fix in the cluster.
++Read more →
+-Catch breaking API changes across 100+ services in CI
+-Anthony Viard
+-Run one API quality gate across 100+ services with the Postman CLI: lint, mock-based contract tests, coverage, and consumer impact. See real reports.
+-Read more →</div></details></div>
+<h2>AI</h2>
+<div class="site"><h3><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic News</a><span class="badge">AI</span></h3><p>Claudeを活用して科学データから発見候補を探索する「Claude Conjectures」の公開と、最大1億ドルの助成金提供が発表されました。あわせて、AIのリスク評価レポートの更新や、暗号化技術の進展に関するOpenAIとの共同声明も掲載されています。</p><details><summary>差分/新着の詳細</summary><div class="diff">-December 17, 2026
++December 18, 2026
++Introducing Claude Conjectures
++Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.
++Updating the alignment and AI R&amp;D risk assessments from our August Risk Report
++We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.
++Joint statement from Anthropic and OpenAI on recent advances in cryptography
++We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards.
++Measuring model capabilities for pacing the frontier
++Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.
+-Measuring model capabilities for pacing the frontier
+-Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.
+-Joint statement from Anthropic and OpenAI on recent advances in cryptography
+-We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards.
+-Updating the alignment and AI R&amp;D risk assessments from our August Risk Report
+-We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.
+-Introducing Claude Haiku 5.5
+-Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.
+-Introducing Claude Opus 5.5
+-Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.
+-292
++293
++Introducing Claude Conjectures
++Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.
++Announcements
++Dec 17, 2026
++Dec 17, 2026
++Announcements
++Introducing Claude Conjectures
++Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.
+-Joint statement on transition to post-quantum cryptography
+-Security
+-Dec 2, 2026
+-Dec 2, 2026
+-Security
+-Joint statement on transition to post-quantum cryptography
+-Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement
+-Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.
+-Announcements
+-Nov 20, 2026
+-Nov 20, 2026
+-Announcements
+-Anthropic announces closing of initial public offering, including
++Joint statement on transition to post-</div></details></div>
+<h2>取得エラー</h2><ul>
+<li>mabl（Release notes）: 403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes</li>
+</ul>
+<footer>Web Summary Agent &mdash; 自動巡回・自動要約レポート</footer>
+</body>
+</html>
