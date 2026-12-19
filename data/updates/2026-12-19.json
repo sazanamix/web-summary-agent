@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-19",
+  "changes": [
+    {
+      "id": "company-valtes-hd",
+      "name": "バルテス・ホールディングス（お知らせ）",
+      "url": "https://www.valtes-hd.co.jp/news/press/",
+      "category": "company",
+      "type": "html",
+      "diff_text": "+2026年12月18日\n+プレスリリース\n+グループ会社情報\n+タビュラ、三菱UFJ銀行「Money Canvas」のUI/UX改善事例を公開～ホーム画面の見やすさを改善、アプリストアの評価も向上～\n-バルテス、「JSTQB® Advanced Level テストアナリスト（ALTA）」の新シラバスに対応したeラーニング講座をリニューアル～講座内容を拡充、図表によ\n+バルテス、「JSTQB® Advanced Level テストアナリスト（ALTA）」の新シラバスに対応したeラーニング講座をリニューアル～講座内容を拡充、図表による解説や模擬問題で資格取得に向けた学習を支援～\n-首都高速道路株式会社より、ETC 専用化事業における対応で表彰を受けました\n-2025年07月22日\n-プレスリリース\n-グループ会社情報\n-バルテスグループ、入社お祝い金として最大 100 万円を贈呈する採用キャンペーンを開始\n-2025年07月01日\n-プレスリリース\n-グループ会\n+首都高速道路株式会社より、ETC",
+      "summary": "バルテスグループのタビュラが三菱UFJ銀行の「Money Canvas」におけるUI/UX改善事例を公開しました。あわせてバルテスは、「JSTQB Advanced Level テストアナリスト」の新シラバスに対応したeラーニング講座をリニューアルし、図表解説や模擬問題の拡充により資格取得支援を強化しています。"
+    },
+    {
+      "id": "company-ptw",
+      "name": "ポールトゥウィン（お知らせ）",
+      "url": "https://www.ptw.inc/news/",
+      "category": "company",
+      "type": "html",
+      "diff_text": "+2026.12.18\n+NEWS\n+ポールトゥウィン、「モバイルゲーム市場調査」第3回を公開\n+ポールトゥウィン、「モバイルゲーム市場調査」第3回を公開\n-【記事・動画：リーダーズインサイト】「『統合』から『成長』へ。AIドリブンな事業展開を加速するポールトゥウィングループ」公開\n-2026.03.5\n-NEWS\n-【記事・動画：Knowledge Hub by PTW】「なぜ品質課題は繰り返さ\n+【記事・動画：リーダーズインサイト】「『統合』から『成長』へ。AIドリブンな事業展開を加",
+      "summary": "ポールトゥウィンは、「モバイルゲーム市場調査」の第3回レポートを公開しました。モバイルゲーム市場の現状や動向に関する詳細な分析結果がまとめられています。"
+    },
+    {
+      "id": "tool-autify",
+      "name": "Autify（リリースノート）",
+      "url": "https://help.autify.com/docs/ja/release-notes",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-17 日前\n+18 日前",
+      "summary": "リリースノート上の経過日数表示が更新されたのみであり、新たな機能追加や重大な変更に関する発表はありません。"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 18, 2026\n+December 19, 2026",
+      "summary": "掲載日付の微細な更新のみが検出されており、新しい記事や発表等の実質的な更新はありません。"
+    },
+    {
+      "id": "ai-openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "+Staying in the loop: Measuring human oversight of agent-mediated AI research\n+Research\n+Dec 18, 2026\n+How we built Intelligent UI in ChatGPT\n+Engineering\n+Dec 18, 2026\n+Introducing GPT-Live-1.2 with full-duplex video\n+Release\n+Dec 18, 2026\n+Market beyond your means\n+Product\n+Dec 18, 2026\n-Is insurance the answer?\n-Intelligence Age\n-Dec 14, 2026\n-Introducing GPT‑6.3 Astra\n-Product\n-Dec 11, 2026\n-GPT‑6.3 Astra System Card\n-Publication\n-Dec 11, 2026\n-(opens in a new window)\n-Reconstructing molecular structures with AI\n-Research\n-Dec 10, 2026",
+      "summary": "OpenAIは、双方向リアルタイム映像に対応した「GPT-Live-1.2」のリリースや、ChatGPTの「Intelligent UI」構築に関する技術ブログを公開しました。また、AIエージェントを活用した研究における人間の監視・介入の測定に関する最新リサーチなども発表されています。"
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": [],
+  "new_candidates": [],
+  "summary_source": "gemini"
+}
