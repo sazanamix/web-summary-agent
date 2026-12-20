@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-20",
+  "changes": [
+    {
+      "id": "company-sqip",
+      "name": "日科技連 SQiP（ソフトウェア品質委員会）",
+      "url": "https://www.juse.or.jp/sqip/",
+      "category": "company",
+      "type": "html",
+      "diff_text": "+2026.12.18\n+【NEW】\n+日科技連  年末年始休業のお知らせ\n-【NEW】",
+      "summary": "+2026.12.18 +【NEW】 +日科技連  年末年始休業のお知らせ -【NEW】\n(要約なし: API応答の解析に失敗)"
+    },
+    {
+      "id": "tool-autify",
+      "name": "Autify（リリースノート）",
+      "url": "https://help.autify.com/docs/ja/release-notes",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-18 日前\n+19 日前",
+      "summary": "-18 日前 +19 日前\n(要約なし: API応答の解析に失敗)"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 19, 2026\n+December 20, 2026\n-293\n+294\n+Expanding our safeguards on AI research\n+Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\n+Safeguards\n+Dec 18, 2026\n+Dec 18, 2026\n+Safeguards\n+Expanding our safeguards on AI research\n+Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\n-We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\n-Announcements\n-Dec 5, 2026\n-Dec 5, 2026\n-Announcements\n-Joint statement from Anthropic and OpenAI on recent advances in cryptography\n-We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\n-Joint statement on transition to post-\n+We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleas",
+      "summary": "-December 19, 2026 +December 20, 2026 -293 +294 +Expanding our safeguards on AI research +Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our…\n(要約なし: API応答の解析に失敗)"
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": [],
+  "new_candidates": [],
+  "summary_source": "gemini_failed: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+}
