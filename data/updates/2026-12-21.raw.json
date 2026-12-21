@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-21",
+  "changes": [
+    {
+      "id": "company-veriserve",
+      "name": "ベリサーブ（プレスリリース）",
+      "url": "https://www.veriserve.co.jp/news/press/",
+      "category": "company",
+      "type": "html",
+      "diff_text": "+2026.12.21\n+サービス\n+プレス\n+シーメンスの産業セキュリティ技術とベリサーブの品質保証の知見を結集製造業のサイバーセキュリティ強化を支援\n-ソフトウェア検証のベリサーブ、モビリティ特化のオンラインカンファレンス『Veriserve Mobility Initiative 2023』オンデマンド配信を開始～MaaS/CASE 実装時代の開発最前線を専門家らが解説～【2023年7月27日（木）終了いたしました】\n-2023.07.05\n-サービス\n-プレス\n-ソフトウェア検証のベリサーブ、 テスト管理ツール「QualityForward」最大\n+ソフトウェア検証のベリサーブ、モビリティ特化のオンラインカンファレンス『Veriserve Mobility Initiative 2023』オンデマンド配信を開始～MaaS/CASE 実装時代の開発最前線を専門家らが解説～【2023年7月27日（木"
+    },
+    {
+      "id": "tool-autify",
+      "name": "Autify（リリースノート）",
+      "url": "https://help.autify.com/docs/ja/release-notes",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-19 日前\n+20 日前"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 20, 2026\n+December 21, 2026"
+    }
+  ],
+  "errors": [
+    {
+      "id": "cert-jstqb",
+      "name": "JSTQB（お知らせ）",
+      "url": "https://www.jstqb.jp/news",
+      "error": "HTTPSConnectionPool(host='www.jstqb.jp', port=443): Read timed out. (read timeout=20)"
+    },
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": []
+}
