@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-22",
+  "changes": [
+    {
+      "id": "tool-autify",
+      "name": "Autify（リリースノート）",
+      "url": "https://help.autify.com/docs/ja/release-notes",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-20 日前\n+21 日前"
+    },
+    {
+      "id": "tool-postman",
+      "name": "Postman（ブログ）",
+      "url": "https://blog.postman.com/",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "+Keep Your Postman Workspace in Sync on Every Merge\n+Anthony Viard\n+Keep your Postman workspace in sync with your repo. A terminal-first workflow with the Postman CLI and GitHub Actions that pushes on every merge to main.\n+Read more →\n-Let an agent change your API, and know when to stop\n-Anthony Viard\n-Run Claude Code auto-fix with the gate-loop skill on an API quality gate: a compatible fix in two rounds, and an agent that knows when to stop.\n-Read more →"
+    },
+    {
+      "id": "tool-magicpod",
+      "name": "MagicPod（お知らせ）",
+      "url": "https://magicpod.com/news/",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-機能一覧\n-料金プラン\n-導入事例\n-イベント\n-資料請求\n-English\n-お問い合わせ\n-無料トライアル\n-ログイン / アカウント作成\n+メインコンテンツへスキップ\n-MagicPodは、「AI駆動開発サミット 2027」にスポンサーとして参加いたします。 「AI駆動開発サミット 2027」について 【概要】生成AIの登場と進化により、いま私たちはソフトウェア開発の歴史における最大の転換点に立っています。「AIをツールとして使う」フェーズは終わり、「AIがソフトウェア開発を行う主体としての開発プロセスを再構築...\n+MagicPodは、「AI駆動開発サミット 2027」にスポンサーとして参加いたします。 「AI駆動開発サミット 2027」について 【概要】生成AIの登場と進化により、いま私たちはソフトウェア開発の歴史における最大の転換点に立っています。「AIをツールとして使う」フェーズは終わり、「AIがソフトウェア開発を行う主体としての開発プロセスを再構築する」AI駆動開発(AI-Driven Develop...\n-MagicPodは、「PHPカンファレンス関西 2026」にブロンズスポンサーとして参加いたします。 「PHPカンファレンス関西 2026」について 【概要】PHPカンファレンス関西は、関西のPHPerが集まり、技術や経験を共有する技術カンファレンスです。2024年の大阪、2025年の神戸に続き、2026年は京都で開催します。今年のテーマは「次は、ここから始ま...\n+MagicPodは、「PHPカンファレンス関西 2026」にブロンズスポンサーとして参加いたします。 「PHPカンファレンス関西 2026」について 【概要】PHPカンファレンス関西は、関西のPHPerが集まり、技術や経験を共有する技術カンファレンスです。2024年の大阪、2025年の神戸に続き、2026年は京都で開催します。今年のテーマは「次は、ここから始まる」。関西で知識と人が交わる場をつくる...\n-平素よりMagicPodをご利用いただき、誠にありがとうございます。 この度、以下の規約・ポリシーを改定いたしますので、お知らせいたします。 改定日 2027年3月15日 改定対象 MagicPod利⽤規約 プライバシーポリシー 改定目的 利⽤者情報および個⼈情報の取扱い、ならびに⽣成AI機能に関連する情報の取扱いについて、より明確にお⽰しするため...\n+平素よりMagicPodをご利用いただき、誠にありがとうございます。 この度、以下の規約・ポリシーを改定いたしますので、お知らせいたします。 改定日 2027年3月15日 改定対象 MagicPod利⽤規約 プライバシーポリシー 改定目的 利⽤者情報および個⼈情報の取扱い、ならびに⽣成AI機能に関連する情報の取扱いについて、より明確にお⽰しするため 主な変更内容 すべての規約・ポリシーに共通する主...\n-AIテスト自動化プラットフォームを提供する株式会社MagicPod（東京都中央区、代表取締役：伊藤 望）は、AIエージェントにMagicPodのテスト自動化のノウハウを追加できる「MagicPod公式Agent Skills」を公開しました。Claude Code、Codex、Grok Build（旧Cursor）などの主要なAIツールに、コマンド一つでインストールできます。 初回リリース...\n+AIテスト自動化プラットフォームを提供する株式会社MagicPod（東京都中央区、代表取締役：伊藤 望）は、AIエージェントにMagicPodのテスト自動化のノウハウを追加できる「MagicPod公式Agent Skills」を公開しました。Claude Code、Codex、Grok Build（旧Cursor）などの主要なAIツールに、コマンド一つでインストールできます。 初回リリースでは、仕...\n-AIテスト自動化プラットフォームを提供する株式会社MagicPod（東京都中央区、代表取締役：伊藤 望）は、モバイルアプリのテスト一括実行において、外部クラウドサービスとの契約なしで実機によるテストを実行できる新オプションの提供を開始したことをお知らせします。 既存のMagicPodプランに追加するだけでご利用いただけるため、実機テス...\n+AIテスト自動化プラットフォームを提供する株式会社MagicPod（東京都中央区、代表取締役：伊藤 望）は、モバイルアプリのテスト一括実行において、外部クラウドサービスとの契約なしで実機によるテストを実行できる新オプションの提供を開始したことをお知らせします。 既存のMagicPodプランに追加するだけでご利用いただけるため、実機テストの導入・運用にかかる手間を大きく削減できます。1台あたり月額3...\n-お客様の声として、コクヨ株式会社様のユーザーインタビューページを公開しましたのでお知らせいたします。 ■導入事例インタビュー 【URL】https://magicpod.com/customer-stories/kokuyo/​​​ 事例インタビューでは、実際にMagicPodを活用されているお客様の生の声をお届けしております。 ぜひご参考ください。\n+お客様の声として、コクヨ株式会社様のユーザーインタビューページを公開しましたのでお知らせいたします。 ■導入事例インタビュー 【URL】 https://magicpod.com/customer-stories/kokuyo/ 事例インタビューでは、実際にMagicPodを活用されているお客様の生の声をお届けしております。 ぜひご参考ください。\n-2026年11月10日 の「日本AI人材研究所」で、CEO伊藤のインタビューが掲載されました。 日本AI人材研究所は、オシジョブ株式会社が運営するWebメディアです。 生成AIを実際の事業や業務に取り入れている企業、実務者、AI人材を受け入れた組織への取材記事やAI活用の実態を調べた独自の調査レポートを公開しています。\n+2026年11月10日 の「日本AI人材研究所」で、CEO伊藤のインタビューが掲載されました。\n-いつもMagicPodをご利用いただき、誠にありがとうございます。 2026年10月21日に公表されたプログラミング言語「PHP」の脆弱性（CVE-2026-109618、CVE-2026-109619）について、弊社サービスへの影響と対応状況をご報告いたします。 ■ 結論​ MagicPodのサービスは、本脆弱性の影響を受けません。 弊社Webサイト（magicpod.com）の一部で本脆弱...\n+いつもMagicPodをご利用いただき、誠にありがとうございます。 2026年10月21日に公表されたプログラミング言語「PHP」の脆弱性（CVE-2026-109618、CVE-2026-109619）について、弊社サービスへの影響と対応状況をご報告いたします。 ■ 結論 ​ MagicPodのサービスは、本脆弱性の影響を受けません。 弊社Webサイト（ magicpod.com ）の一部で本脆...\n-AIテスト自動化プラットフォームを提供する株式会社MagicPod（東京都中央区、代表取締役：伊藤 望）は、外部AIエージェントと連携する新しい「MagicPod MCPサーバー」の提供を開始したことをお知らせします。 新しいMCPサーバーでは、Claude、ChatGPTなど普段お使いのAIサービスから、MagicPodのテストケースを対話的に作成・編集できます。...\n+AIテスト自動化プラットフォームを提供する株式会社MagicPod（東京都中央区、代表取締役：伊藤 望）は、外部AIエージェントと連携する新しい「MagicPod MCPサーバー」の提供を開始したことをお知らせします。 新しいMCPサーバーでは、Claude、ChatGPTなど普段お使いのAIサービスから、MagicPodのテストケースを対話的に作成・編集できます。手元のファイル（ソースコード・E..."
+    },
+    {
+      "id": "tool-cypress",
+      "name": "Cypress（リリースノート／Atom）",
+      "url": "https://github.com/cypress-io/cypress/releases.atom",
+      "category": "tool",
+      "type": "rss",
+      "diff_text": "- chore: release @cypress/webpack-dev-server-v6.3.0\n  https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.3.0\n  <p>[skip ci]</p>"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 21, 2026\n+December 22, 2026\n+Introducing Claude Opus 5.6 and Claude Sonnet 5.6\n+More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\n-Updating the alignment and AI R&D risk assessments from our August Risk Report\n-We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\n-Measuring model capabilities for pacing the frontier\n-Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.\n-Introducing Claude Fable 5.2 and Claude Mythos 5.2\n-Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\n+Sharing our current approach to aligning Claude\n+We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.\n+Updating Claude’s constitution\n+We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\n-294\n+297\n+Piloting a speed limit on AI self-improvement\n+What we learned from holding a new frontier model back from capabilities research for 14 days.\n+Policy\n+Dec 21, 2026\n+Dec 21, 2026\n+Policy\n+Piloting a speed limit on AI self-improvement\n+What we learned from holding a new frontier model back from capabilities research for 14 days.\n+Updating Claude’s constitution\n+We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\n+Policy\n+Dec 21, 2026\n+Dec 21, 2026\n+Policy\n+Updating Claude’s constitution\n+We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\n+Introducing Claude Opus 5.6 and Claude Sonnet 5.6\n+More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\n+Announcements\n+Dec 21, 2026\n+Dec 21, 2026\n+Announcements\n+Introducing Claude Opus 5.6 and Claude Sonnet 5.6\n+More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\n-Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\n-Policy principles for embedding independent evaluators in frontier AI companies\n-Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\n-Policy\n-Dec 15, 2026\n-Dec 15, 2026\n-Policy\n-Policy principles for embedding independent evaluators in frontier AI companies\n-Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\n-Updating the alignment and AI R&D risk assessments from our August Risk Report\n-We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\n-Announcements\n-Dec 10, 2026\n-Dec 10, 2026\n-Announcements\n-Updating the alignment and AI R&D risk assessments from our August Risk Report\n-We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\n-Joint statement from Anthropic and OpenAI on recent advances in cryptography\n-We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleas\n+Our report details how Claude was used in an operatio"
+    },
+    {
+      "id": "ai-openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "+Introducing OpenAI Voyager\n+Release\n+Dec 21, 2026\n+GPT-Ada helps physicists make progress on decades-old problems\n+Science\n+Dec 21, 2026\n+Addendum to GPT‑6.3 Astra System Card: GPT‑Ada\n+Publication\n+Dec 21, 2026\n+(opens in a new window)\n+Introducing GPT-6.2 Cyber\n+Product\n+Dec 21, 2026\n-Dynamic Weird Machine Programming\n-Research\n-Dec 15, 2026\n-AI use is accelerating. So is the gap between companies.\n-Company\n-Dec 15, 2026\n-Meet Skydive\n-Product\n-Dec 14, 2026\n-Preserving human understanding in the age of superintelligence\n-Company\n-Dec 14, 2026"
+    },
+    {
+      "id": "ai-moonshot",
+      "name": "Moonshot AI（Kimi Blog）",
+      "url": "https://www.kimi.com/blog/",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-Kimi K3.1 Pro\n-2026-10-24\n+Kimi K3.2 Flash\n+2026-12-22\n+Kimi K3.2 Flash\n+2026-12-22"
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": []
+}
