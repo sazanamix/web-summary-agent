@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-23",
+  "changes": [
+    {
+      "id": "tool-autify",
+      "name": "Autify（リリースノート）",
+      "url": "https://help.autify.com/docs/ja/release-notes",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-21 日前\n+22 日前"
+    },
+    {
+      "id": "tool-postman",
+      "name": "Postman（ブログ）",
+      "url": "https://blog.postman.com/",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "+Zero Keys in the Service: How Postman’s Integrations Platform Runs on Passport\n+Mohit Punjabi\n+See how Postman’s Integrations Platform uses Passport service principals to run on Kubernetes with zero API keys in the service. Learn how it works.\n+Read more →\n-What’s new in Postman: Skills over MCP, monitors, OAuth 2.0\n-Quinton Wall\n-Postman now supports Skills over MCP, Single Request Monitors, and OAuth 2.0 token fetching in monitors and the Postman CLI. See how each works.\n-Read more →"
+    },
+    {
+      "id": "tool-cypress",
+      "name": "Cypress（リリースノート／Atom）",
+      "url": "https://github.com/cypress-io/cypress/releases.atom",
+      "category": "tool",
+      "type": "rss",
+      "diff_text": "- v16.7.0\n  https://github.com/cypress-io/cypress/releases/tag/v16.7.0\n  <p>Changelog: <a href=\"https://docs.cypress.io/app/references/changelog#16-7-0\" rel=\"nofollow\">https://docs.cypress.io/app/references/changelog#16-7-0</a></p>"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 22, 2026\n+December 23, 2026"
+    },
+    {
+      "id": "ai-openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "+ChatGPT for Financial Services\n+Product\n+Dec 22, 2026\n+An update on OpenAI’s approach to safety cases\n+Safety and Alignment\n+Dec 22, 2026\n+Opening an OpenAI Office in Canada\n+Company\n+Dec 22, 2026\n-Introducing GPT-Live-1.2 with full-duplex video\n-Release\n-Dec 18, 2026\n-Market beyond your means\n-Product\n-Dec 18, 2026\n-The judgement bubble\n-Intelligence Age\n-Dec 15, 2026"
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": []
+}
