@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-29",
+  "new_candidates": [
+    {
+      "hub_id": "hub-awesome-testing",
+      "hub_name": "awesome-testing (GitHub)",
+      "hub_url": "https://github.com/TheJambo/awesome-testing",
+      "category": "tool",
+      "candidates": [
+        {
+          "text": "Email Validation test addresses",
+          "url": "https://email-validation.org/docs/test-addresses/"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "checked_at": "2026-12-29T04:10:20.761297+00:00"
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-29",
+  "changes": [
+    {
+      "id": "tool-autify",
+      "name": "Autify（リリースノート）",
+      "url": "https://help.autify.com/docs/ja/release-notes",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-27 日前\n+28 日前",
+      "summary": "-27 日前 +28 日前\n(要約なし: API応答の解析に失敗)"
+    },
+    {
+      "id": "tool-postman",
+      "name": "Postman（ブログ）",
+      "url": "https://blog.postman.com/",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-WAG with Passport: Giving AI Agents Scoped API Access\n-Arpit Kumar\n-Learn how Workload Authorization Grant (WAG) gives AI agents their own identity, and how Passport turns it into scoped, safe access to any API.\n+Postman v12 Performance: 32% Faster Everyday Workflows\n+Abhinav Asthana\n+Postman v12 is 32% faster across common flows, with requests opening 2x faster. See what we changed under the hood to speed up your daily API work.\n+Give your coding agent a place to do API engineering with postman init\n+Harsh Vardhan\n+See how postman init sets up your repo so a coding agent saves its API checks as a collection that reviewers can rerun.\n+Read more →\n-Running Postman skills in agent workflows: from click to terminal\n-Anthony Viard\n-How the Postman CLI, MCP server, and plugin skills let coding agents mock APIs and review breaking changes, locally and in CI.\n-Read more →",
+      "summary": "-WAG with Passport: Giving AI Agents Scoped API Access -Arpit Kumar -Learn how Workload Authorization Grant (WAG) gives AI agents their own identity, and how Passport turns it into scoped, safe access…\n(要約なし: API応答の解析に失敗)"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 28, 2026\n+December 29, 2026",
+      "summary": "-December 28, 2026 +December 29, 2026\n(要約なし: API応答の解析に失敗)"
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": [],
+  "new_candidates": [
+    {
+      "hub_id": "hub-awesome-testing",
+      "hub_name": "awesome-testing (GitHub)",
+      "hub_url": "https://github.com/TheJambo/awesome-testing",
+      "category": "tool",
+      "candidates": [
+        {
+          "text": "Email Validation test addresses",
+          "url": "https://email-validation.org/docs/test-addresses/"
+        }
+      ]
+    }
+  ],
+  "summary_source": "gemini_failed: 503 Service Unavailable: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+}
