@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-31",
+  "changes": [
+    {
+      "id": "tool-autify",
+      "name": "Autify（リリースノート）",
+      "url": "https://help.autify.com/docs/ja/release-notes",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "-29 日前\n+1 か月前",
+      "summary": "表示されている日付の表記が更新されたのみで、新機能や製品の更新に関する実質的な情報はありません。"
+    },
+    {
+      "id": "tool-postman",
+      "name": "Postman（ブログ）",
+      "url": "https://blog.postman.com/",
+      "category": "tool",
+      "type": "html",
+      "diff_text": "+A Software Factory for API Tickets with the Postman Plugin\n+Talia Kohan\n+Run a ticket through a software factory and let the Postman plugin handle context, simulation and verification. See the real red and green runs.\n+Read more →\n-Test your MCP server’s skills with the Postman CLI\n-Anthony Viard\n-Use postman mcp skills in the Postman CLI to check that the skills your MCP server publishes match their manifest, locally and in CI.\n-Read more →",
+      "summary": "Postmanプラグインを活用してAPIチケットの処理、シミュレーション、検証を支援する「ソフトウェアファクトリ」に関する記事が公開されました。チケットに応じたテストの実行や成否の確認を効率化する仕組みが紹介されています。"
+    },
+    {
+      "id": "tool-vibium",
+      "name": "Vibium（リリースノート／Atom）",
+      "url": "https://github.com/VibiumDev/vibium/releases.atom",
+      "category": "tool",
+      "type": "rss",
+      "diff_text": "- nightly-2026.12.29-dev.20261229185330-f64f517\n  https://github.com/VibiumDev/vibium/releases/tag/nightly-2026.12.29-dev.20261229185330-f64f517\n  <p>Automated, unsupported nightly build from main.</p>",
+      "summary": "mainブランチから自動生成されたNightlyビルド（開発版）の情報が更新されました。本ビルドはサポート対象外の開発向け自動ビルドとなっています。"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 30, 2026\n+December 31, 2026",
+      "summary": "ページ上の日付表記が更新されたのみで、新しい発表や記事などの実質的な更新内容はありません。"
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": [],
+  "new_candidates": [],
+  "summary_source": "gemini"
+}
