@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "changes": [
+    {
+      "id": "company-digitalhearts",
+      "name": "デジタルハーツホールディングス（IRニュース）",
+      "url": "https://www.digitalhearts-hd.com/ir/news/",
+      "category": "company",
+      "type": "html",
+      "diff_text": "+2027年"
+    },
+    {
+      "id": "ai-anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "type": "html",
+      "diff_text": "-December 31, 2026\n+January 1, 2027\n-Our report details how Claude was used in an operatio\n+Our report details how Claude was used in an operation "
+    }
+  ],
+  "errors": [
+    {
+      "id": "tool-mabl",
+      "name": "mabl（Release notes）",
+      "url": "https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes",
+      "error": "403 Client Error: Forbidden for url: https://help.mabl.com/hc/en-us/categories/14266932526484-Release-notes"
+    }
+  ],
+  "baseline_created": []
+}
